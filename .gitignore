@@ -20,6 +20,7 @@ api
 go.work
 
 # Build artifacts
+app
 *.prof
 coverage.txt
 
